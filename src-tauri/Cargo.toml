@@ -45,7 +45,7 @@ tauri-plugin-global-shortcut = "2"
 # Windows API, for giving the keyboard back to the previous window (src/focus.rs) and for
 # the memory and Windows version in the app log (src/applog.rs).
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
   "Wdk_System_SystemServices",
   "Win32_Foundation",
   "Win32_System_ProcessStatus",
